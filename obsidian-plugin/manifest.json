@@ -1,0 +1,9 @@
+{
+  "id": "content-intake",
+  "name": "Content Intake",
+  "version": "0.1.5",
+  "minAppVersion": "1.5.0",
+  "description": "Extract source text and media into Markdown notes without generating summaries or tags.",
+  "author": "Jennifer Fan (fanyi-J)",
+  "isDesktopOnly": true
+}

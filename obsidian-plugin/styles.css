@@ -1,0 +1,47 @@
+.content-intake-modal {
+  width: min(900px, calc(100vw - 48px));
+  max-width: 900px;
+}
+
+.content-intake-modal .setting-item {
+  border: 0;
+  padding-top: 0.75rem;
+}
+
+.content-intake-modal .setting-item-info {
+  flex: 0 0 auto;
+  min-width: 7rem;
+}
+
+.content-intake-modal .setting-item-control {
+  flex: 1 1 auto;
+}
+
+.content-intake-modal .setting-item-control input[type="text"] {
+  width: 100%;
+  min-width: min(38rem, 62vw);
+}
+
+.content-intake-modal__hint {
+  color: var(--text-muted);
+  font-size: var(--font-ui-smaller);
+  margin: 0.5rem 0 1rem;
+}
+
+.content-intake-modal__actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+@media (max-width: 720px) {
+  .content-intake-modal .setting-item {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .content-intake-modal .setting-item-control input[type="text"] {
+    min-width: 0;
+  }
+}
